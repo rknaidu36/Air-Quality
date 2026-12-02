@@ -1,0 +1,5 @@
+cd "C:\Users\rknai\OneDrive\Desktop\Air Quality"
+python data_logger.py
+
+cd "C:\Users\rknai\OneDrive\Desktop\Air Quality"
+python -m streamlit run dashboard.py
